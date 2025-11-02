@@ -1,14 +1,16 @@
 
 import './App.css'
 import DaisyNav from './Components/DaisyNav'
+import Navbar from './Components/Navbar'
 
 function App() {
   
 
   return (
     <>
-       <DaisyNav></DaisyNav>
-      <h1 className='text-6xl'>Vite + React</h1>
+     <Navbar></Navbar>
+       {/* <DaisyNav></DaisyNav> */}
+  
      
     </>
   )
